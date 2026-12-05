@@ -93,16 +93,15 @@ button
 {
     width: 50px;
     height: 30px;
-    border-radius: 50px;
+    border-radius: 20px;
     background-color: orange;
     color: rgb(38, 16, 243);
-    border-width: 5px;
     font-size: 20px;
 }
 button:hover
 {
     background-color: brown;
-}
+} 
 
 calculator.js
 function AppendNumber(x)
@@ -125,6 +124,6 @@ function result()
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot (79).png>)
+![alt text](<Screenshot (80).png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
